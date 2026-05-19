@@ -2,19 +2,17 @@
 
 <!-- Typing Header -->
 <h1>
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=1000&color=00F2FE&center=true&vCenter=true&width=650&height=70&lines=Hi+👋,+I'm+Sulayman+Ahmed;Full+Stack+Web+Developer;Turning+Ideas+Into+Reality" />
-  </a>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=34&pause=1000&color=00F2FE&center=true&vCenter=true&width=650&height=70&lines=Hi+👋,+I'm+Sulayman+Ahmed+Khan;Full+Stack+Web+Developer;Turning+Ideas+Into+Reality" />
 </h1>
 
 <!-- Subtitle -->
 <p>
-🚀 Passionate Full Stack Developer from Bangladesh 🇧🇩  
-Building modern, responsive, and scalable web applications.
+🚀 Full Stack Web Developer from Bangladesh 🇧🇩  
+Building modern, fast & scalable web applications.
 </p>
 
 <!-- Profile Views -->
-<img src="https://komarev.com/ghpvc/?username=sulayman-ahmed-khan&label=Profile%20Views&color=00f2fe&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=sulayman-a-khan&label=Profile%20Views&color=00f2fe&style=for-the-badge" />
 
 </div>
 
@@ -22,13 +20,13 @@ Building modern, responsive, and scalable web applications.
 
 ## 👨‍💻 About Me
 
-💡 I’m **Sulayman Ahmed Khan**, a Full Stack Web Developer from Bangladesh 🇧🇩  
-I specialize in building fast, scalable, and user-friendly web applications.
+Hi, I’m **Sulayman Ahmed Khan**, a Full Stack Web Developer from Bangladesh 🇧🇩  
+I specialize in building modern, responsive, and scalable web applications.
 
 - ⚡ JavaScript | React | Next.js | Node.js | Express.js  
-- 🌐 Passionate about modern web technologies  
+- 🌐 Passionate about web development & clean UI design  
 - 🚀 Love turning ideas into real-world projects  
-- 📚 Always learning and improving daily  
+- 📚 Always learning new technologies  
 
 ---
 
@@ -55,8 +53,8 @@ I specialize in building fast, scalable, and user-friendly web applications.
 ### 🧰 Tools
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white"/>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white"/>
 </p>
 
 ---
@@ -65,8 +63,9 @@ I specialize in building fast, scalable, and user-friendly web applications.
 
 <div align="center">
 
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=sulayman-ahmed-khan&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sulayman-ahmed-khan&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="160em" src="https://github-readme-stats.vercel.app/api?username=sulayman-a-khan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sulayman-a-khan&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
