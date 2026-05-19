@@ -1,38 +1,36 @@
 <div align="center">
 
-<!-- Typing Header -->
+<!-- HERO -->
 <h1>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=34&pause=1000&color=00F2FE&center=true&vCenter=true&width=650&height=70&lines=Hi+👋,+I'm+Sulayman+Ahmed+Khan;Full+Stack+Web+Developer;Turning+Ideas+Into+Reality" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=34&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=70&lines=Hi+👋,+I'm+Sulayman+Ahmed+Khan;Full+Stack+Web+Developer;Building+Scalable+Web+Apps" />
 </h1>
 
-<!-- Subtitle -->
 <p>
-🚀 Full Stack Web Developer from Bangladesh 🇧🇩  
-Building modern, fast & scalable web applications.
+🚀 Full Stack Developer from Bangladesh 🇧🇩  
+Building modern, fast, and scalable web applications.
 </p>
 
-<!-- Profile Views -->
-<img src="https://komarev.com/ghpvc/?username=sulayman-a-khan&label=Profile%20Views&color=00f2fe&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=sulayman-a-khan&label=Profile%20Views&color=58a6ff&style=for-the-badge" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## ⚡ ABOUT ME
 
-Hi, I’m **Sulayman Ahmed Khan**, a Full Stack Web Developer from Bangladesh 🇧🇩  
-I specialize in building modern, responsive, and scalable web applications.
+Full Stack Developer | JavaScript Enthusiast | Problem Solver  
+Passionate about building real-world scalable web applications  
 
 - ⚡ JavaScript | React | Next.js | Node.js | Express.js  
-- 🌐 Passionate about web development & clean UI design  
-- 🚀 Love turning ideas into real-world projects  
+- 🌐 Clean UI + scalable backend systems  
+- 🚀 Turning ideas into production-ready apps  
 - 📚 Always learning new technologies  
 
 ---
 
-## 🛠️ Tech Stack
+## 🧠 TECH STACK
 
-### 🎯 Frontend
+### 🎨 Frontend
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
@@ -50,7 +48,7 @@ I specialize in building modern, responsive, and scalable web applications.
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
 </p>
 
-### 🧰 Tools
+### 🧰 TOOLS
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
@@ -59,36 +57,28 @@ I specialize in building modern, responsive, and scalable web applications.
 
 ---
 
-## 📊 GitHub Stats
+## 🌐 CONNECT WITH ME
 
 <div align="center">
 
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=sulayman-a-khan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; max-width: 420px; margin: auto;">
 
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sulayman-a-khan&layout=compact&theme=tokyonight&hide_border=true" />
+  <a href="https://www.linkedin.com/in/sulayman-dev">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+
+  <a href="mailto:hellosulayman@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+
+  <a href="https://wa.me/8801999129991">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+  </a>
+
+  <a href="https://sulayman-one.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
 
 </div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/sulayman-dev">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:hellosulayman@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://wa.me/8801999129991">
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-</a>
-
-<a href="https://sulayman-one.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
 
 </div>
