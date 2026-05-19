@@ -1,21 +1,17 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Hi+👋,+I'm+Sulayman+Ahmed+Khan;Frontend+Web+Developer;Building+Interactive+Web+Apps" alt="Typing SVG" />
+  <!-- Gradient Heading Design -->
+  <h1><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&pause=1000&color=00F2FE&background=14141400&center=true&vCenter=true&width=650&height=70&lines=Hi+👋,+I'm+Sulayman+Ahmed;Frontend+Web+Developer;Turning+Ideas+Into+Reality" alt="Typing SVG" /></a></h1>
 
   <p>🚀 A passionate Frontend / Full Stack Developer from Bangladesh, dedicated to building responsive, pixel-perfect, and user-centric digital experiences.</p>
 
   <!-- Profile Views Shield -->
-  <img src="https://komarev.com/ghpvc/?username=sulayman-ahmed-khan&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="sulayman-ahmed-khan profile views" />
+  <img src="https://komarev.com/ghpvc/?username=sulayman-ahmed-khan&label=Profile%20views&color=00f2fe&style=for-the-badge" alt="sulayman-ahmed-khan profile views" />
 </div>
 
 ---
 
 ## 👋 About Me
 Hi, I’m **Sulayman Ahmed Khan**, a web developer from Bangladesh 🇧🇩. I work with JavaScript, React, Next.js, Node.js, Express.js and modern web technologies to build fast, responsive, and scalable applications. I enjoy learning new tools, improving my development skills, and turning ideas into real-world projects.
-
-*   👨‍💻 **My Workspace:** Successfully developed 10+ real-world projects, including e-commerce platforms, responsive dashboards, and a specialized Job Application Tracker.
-*   📝 **Writing:** I regularly share technical articles and frontend insights over at [sulayman-one.vercel.app](https://sulayman-one.vercel.app).
-*   📫 **Let's Connect:** Drop me a line at **hellosulayman@gmail.com** for collaborations, remote opportunities, or internships.
-*   📄 **My Resume:** Check out my technical journey and detailed experiences [Right Here](https://sulayman-one.vercel.app/resume.pdf).
 
 ---
 
@@ -78,7 +74,10 @@ Hi, I’m **Sulayman Ahmed Khan**, a web developer from Bangladesh 🇧🇩. I w
   <a href="mailto:hellosulayman@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <a href="https://wa.me/8801999129991" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
   <a href="https://sulayman-one.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0E75B6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-0E75B6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio Site" />
   </a>
 </div>
