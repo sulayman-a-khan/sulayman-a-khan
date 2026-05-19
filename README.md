@@ -9,9 +9,9 @@
 
 ---
 
-## 💫 About Me
+## 👋 About Me
+Hi, I’m **Sulayman Ahmed Khan**, a web developer from Bangladesh 🇧🇩. I work with JavaScript, React, Next.js, Node.js, Express.js and modern web technologies to build fast, responsive, and scalable applications. I enjoy learning new tools, improving my development skills, and turning ideas into real-world projects.
 
-*   🌱 **Currently Mastering:** Modern frontend architectures using **React.js**, **Next.js**, and backend integration with **Node.js**.
 *   👨‍💻 **My Workspace:** Successfully developed 10+ real-world projects, including e-commerce platforms, responsive dashboards, and a specialized Job Application Tracker.
 *   📝 **Writing:** I regularly share technical articles and frontend insights over at [sulayman-one.vercel.app](https://sulayman-one.vercel.app).
 *   📫 **Let's Connect:** Drop me a line at **hellosulayman@gmail.com** for collaborations, remote opportunities, or internships.
